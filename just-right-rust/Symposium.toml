@@ -1,0 +1,5 @@
+name = "just-right-rust"
+depends-on = ["*"]
+
+[[plugins]]
+source.cargo = "just-right-rust"
