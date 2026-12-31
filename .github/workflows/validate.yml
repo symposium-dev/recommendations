@@ -27,3 +27,8 @@ jobs:
         run: cargo install symposium --git https://github.com/symposium-dev/symposium
       - name: Validate
         run: cargo agents plugin validate .
+      - name: Warn about unqualified dependencies
+        run: |
+          if ! cargo agents plugin validate . --no-check-crates --require-qualified-dependencies; then
+            echo "::warning::The dependency prefix check failed. See the log for details. Use cargo: for Rust crates."
+          fi

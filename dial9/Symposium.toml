@@ -1,5 +1,9 @@
 name = "dial9"
-depends-on = ["dial9-tokio-telemetry", "dial9", "dial9-viewer"]
+depends-on = [
+    "cargo:dial9-tokio-telemetry",
+    "cargo:dial9",
+    "cargo:dial9-viewer",
+]
 
 # The dial9 skills ship in the dial9-viewer crate; load it as a plugin so its
 # skills/ are contributed whenever this plugin is active.
