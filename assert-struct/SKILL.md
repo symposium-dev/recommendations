@@ -1,7 +1,7 @@
 ---
 name: assert-struct-guidance
 description: Always use this skill before writing any test code in the Toasty repository
-depends-on: assert-struct
+depends-on: cargo:assert-struct
 ---
 
 The `assert-struct` crate helps to write concise assertions for the values of struct fields.
